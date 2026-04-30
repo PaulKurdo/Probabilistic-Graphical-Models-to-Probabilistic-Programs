@@ -1,0 +1,101 @@
+[
+  {
+    "data": {
+      "id": "plate-1183e915-12cd-4c16-ab9e-1f2875d294f5",
+      "label": "n",
+      "type": "plate",
+      "sample": "25"
+    },
+    "position": {
+      "x": 1010,
+      "y": 570
+    }
+  },
+  {
+    "data": {
+      "id": "var-86740962-74e6-439f-992a-365ed9433568",
+      "label": "theta",
+      "type": "var",
+      "dist": {
+        "name": "Beta",
+        "params": {
+          "concentration1": {
+            "mode": "ref",
+            "ref": "param-712daff3-3298-43d1-8e08-79007560ac36"
+          },
+          "concentration0": {
+            "mode": "ref",
+            "ref": "param-6b8ce542-69de-454d-9e1a-0d998d2dba4b"
+          }
+        }
+      }
+    },
+    "position": {
+      "x": 1010,
+      "y": 360
+    },
+    "classes": "var"
+  },
+  {
+    "data": {
+      "id": "var-77ba5fb6-6fc9-4471-b2c3-3c3f2ed60f9f",
+      "label": "y",
+      "parent": "plate-1183e915-12cd-4c16-ab9e-1f2875d294f5",
+      "type": "var observed"
+    },
+    "position": {
+      "x": 1010,
+      "y": 570
+    },
+    "classes": "var observed"
+  },
+  {
+    "data": {
+      "id": "param-6b8ce542-69de-454d-9e1a-0d998d2dba4b",
+      "label": "alpha",
+      "type": "param",
+      "value": "1"
+    },
+    "position": {
+      "x": 420.83333333333326,
+      "y": 150
+    }
+  },
+  {
+    "data": {
+      "id": "param-712daff3-3298-43d1-8e08-79007560ac36",
+      "label": "beta",
+      "type": "param",
+      "_edge_order": 1,
+      "value": "2"
+    },
+    "position": {
+      "x": 1599.1666666666667,
+      "y": 150
+    }
+  },
+  {
+    "data": {
+      "source": "param-6b8ce542-69de-454d-9e1a-0d998d2dba4b",
+      "target": "var-86740962-74e6-439f-992a-365ed9433568",
+      "type": "edge",
+      "id": "5790982a-3acf9d1d-3418-4c7d-8589-0e5d3be436fc"
+    }
+  },
+  {
+    "data": {
+      "source": "var-86740962-74e6-439f-992a-365ed9433568",
+      "target": "var-77ba5fb6-6fc9-4471-b2c3-3c3f2ed60f9f",
+      "type": "edge",
+      "id": "d65b4f7c-d345b858-8de2-49d7-b33d-e761339d8159"
+    }
+  },
+  {
+    "data": {
+      "source": "param-712daff3-3298-43d1-8e08-79007560ac36",
+      "target": "var-86740962-74e6-439f-992a-365ed9433568",
+      "type": "edge",
+      "id": "f08a996f-2012feca-757c-4e5b-90b2-76e87e7915ea"
+    }
+  }
+]

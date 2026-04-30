@@ -1,0 +1,107 @@
+[
+  {
+    "data": {
+      "id": "plate-6d29f75e-7531-4281-bc7b-436c32e27c04",
+      "label": "n",
+      "type": "plate",
+      "sample": "25"
+    },
+    "position": {
+      "x": 1010,
+      "y": 570
+    }
+  },
+  {
+    "data": {
+      "id": "var-8ad22da6-00a4-4228-a205-a579ad6283f7",
+      "label": "theta",
+      "type": "var",
+      "dist": {
+        "name": "Beta",
+        "params": {
+          "concentration1": {
+            "mode": "ref",
+            "ref": "param-1cb70063-13e8-40f4-ba0a-ffc6a9111ab3"
+          },
+          "concentration0": {
+            "mode": "ref",
+            "ref": "param-2b8a35e3-4d25-439c-b787-7da8024c456c"
+          }
+        }
+      }
+    },
+    "position": {
+      "x": 1010,
+      "y": 360
+    }
+  },
+  {
+    "data": {
+      "id": "var-cf10bf45-eff0-4da4-a4db-f71479218c97",
+      "label": "y",
+      "parent": "plate-6d29f75e-7531-4281-bc7b-436c32e27c04",
+      "type": "var observed",
+      "dist": {
+        "name": "Bernoulli",
+        "params": {
+          "probs": {
+            "mode": "ref",
+            "ref": "var-8ad22da6-00a4-4228-a205-a579ad6283f7"
+          }
+        }
+      }
+    },
+    "position": {
+      "x": 1010,
+      "y": 570
+    }
+  },
+  {
+    "data": {
+      "id": "param-2b8a35e3-4d25-439c-b787-7da8024c456c",
+      "label": "alpha",
+      "type": "param",
+      "value": "1"
+    },
+    "position": {
+      "x": 1599.1666666666667,
+      "y": 150
+    }
+  },
+  {
+    "data": {
+      "id": "param-1cb70063-13e8-40f4-ba0a-ffc6a9111ab3",
+      "label": "beta",
+      "type": "param",
+      "value": "2"
+    },
+    "position": {
+      "x": 420.83333333333326,
+      "y": 150
+    }
+  },
+  {
+    "data": {
+      "source": "param-2b8a35e3-4d25-439c-b787-7da8024c456c",
+      "target": "var-8ad22da6-00a4-4228-a205-a579ad6283f7",
+      "type": "edge",
+      "id": "5790982a-ed138ad9-227b-4cf4-9370-cb33deed5c9f"
+    }
+  },
+  {
+    "data": {
+      "source": "var-8ad22da6-00a4-4228-a205-a579ad6283f7",
+      "target": "var-cf10bf45-eff0-4da4-a4db-f71479218c97",
+      "type": "edge",
+      "id": "d65b4f7c-12370289-fa30-41d5-83c6-8f4ce3d2b0a1"
+    }
+  },
+  {
+    "data": {
+      "source": "param-1cb70063-13e8-40f4-ba0a-ffc6a9111ab3",
+      "target": "var-8ad22da6-00a4-4228-a205-a579ad6283f7",
+      "type": "edge",
+      "id": "f08a996f-604035d7-eef6-46f4-9380-b0dd3e33ffa5"
+    }
+  }
+]

@@ -1,0 +1,104 @@
+[
+  {
+    "data": {
+      "id": "var-3a31768d-1161-44da-af38-e696abb7d4b7",
+      "label": "X\u1d62",
+      "type": "var",
+      "dist": {
+        "name": "Bernoulli",
+        "params": {
+          "probs": {
+            "mode": "ref",
+            "ref": "param-f70cbbef-4f5c-4987-97b1-9760427ed2bc"
+          }
+        }
+      },
+      "parent": "plate-0a3f94b2-d507-400f-bc1c-64d1777fb55b"
+    },
+    "position": {
+      "x": 1010.3402500000003,
+      "y": 369.8835833333333
+    }
+  },
+  {
+    "data": {
+      "id": "var-a80a63d1-5f75-4f42-937a-edeb65fe87e9",
+      "label": "Y\u1d62",
+      "type": "var observed",
+      "parent": "plate-0a3f94b2-d507-400f-bc1c-64d1777fb55b",
+      "dist": {
+        "name": "HalfNormal",
+        "params": {
+          "scale": {
+            "mode": "ref",
+            "ref": "param-1e7094de-7b3a-4ee8-a5b1-e1c72beeeabd"
+          }
+        }
+      }
+    },
+    "position": {
+      "x": 1019.0859999999999,
+      "y": 473.57233333333346
+    }
+  },
+  {
+    "data": {
+      "id": "param-f70cbbef-4f5c-4987-97b1-9760427ed2bc",
+      "label": "\u03b8",
+      "type": "param"
+    },
+    "position": {
+      "x": 1007.8265833333335,
+      "y": 251.91941666666668
+    }
+  },
+  {
+    "data": {
+      "id": "plate-0a3f94b2-d507-400f-bc1c-64d1777fb55b",
+      "label": "New Plate",
+      "type": "plate",
+      "sample": "50"
+    },
+    "position": {
+      "x": 1014.963125,
+      "y": 421.9779583333334
+    }
+  },
+  {
+    "data": {
+      "source": "param-f70cbbef-4f5c-4987-97b1-9760427ed2bc",
+      "target": "var-3a31768d-1161-44da-af38-e696abb7d4b7",
+      "type": "edge",
+      "id": "d6a280a0-e76ff356-733f-41a1-a6a8-78a580f5d53b"
+    }
+  },
+  {
+    "data": {
+      "source": "var-3a31768d-1161-44da-af38-e696abb7d4b7",
+      "target": "var-a80a63d1-5f75-4f42-937a-edeb65fe87e9",
+      "type": "edge",
+      "id": "d5ff6558-6fd6836e-6db1-4d38-9d76-a6ca30ad5368"
+    }
+  },
+  {
+    "data": {
+      "id": "param-1e7094de-7b3a-4ee8-a5b1-e1c72beeeabd",
+      "label": "hyper_0",
+      "type": "param",
+      "_edge_order": 1,
+      "value": ""
+    },
+    "position": {
+      "x": 889.6321666666666,
+      "y": 483.80516666666665
+    }
+  },
+  {
+    "data": {
+      "source": "param-1e7094de-7b3a-4ee8-a5b1-e1c72beeeabd",
+      "target": "var-a80a63d1-5f75-4f42-937a-edeb65fe87e9",
+      "type": "edge",
+      "id": "d19fc489-59c1-4f23-a05d-f1a11d087463"
+    }
+  }
+]

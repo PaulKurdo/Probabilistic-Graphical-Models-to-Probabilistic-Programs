@@ -1,0 +1,129 @@
+[
+  {
+    "data": {
+      "id": "plate-26376817-fb6a-40e8-983e-f89b4b902d64",
+      "label": "Plate1",
+      "type": "plate",
+      "sample": "10"
+    },
+    "classes": "plate"
+  },
+  {
+    "data": {
+      "id": "plate-3e439d76-deba-49bb-9db8-e57f93c3d611",
+      "label": "Plate2",
+      "type": "plate",
+      "sample": "10"
+    },
+    "classes": "plate"
+  },
+  {
+    "data": {
+      "id": "param-574de54c-72b0-4df5-875c-ba874d20479c",
+      "label": "paramo",
+      "type": "param"
+    },
+    "classes": "param"
+  },
+  {
+    "data": {
+      "id": "var-63924601-b233-406d-b270-5ac0f46ef7f3",
+      "label": "latent4",
+      "type": "var",
+      "parent": "plate-3e439d76-deba-49bb-9db8-e57f93c3d611"
+    },
+    "classes": "var"
+  },
+  {
+    "data": {
+      "id": "var-433a45e5-8e6b-42d7-8121-9ac3cfe60420",
+      "label": "latenjo",
+      "type": "var",
+      "parent": "plate-3e439d76-deba-49bb-9db8-e57f93c3d611"
+    },
+    "classes": "var"
+  },
+  {
+    "data": {
+      "id": "var-fe52e785-5977-4209-9c89-0db6e10de0cb",
+      "label": "laten 2",
+      "type": "var",
+      "parent": "plate-3e439d76-deba-49bb-9db8-e57f93c3d611"
+    },
+    "classes": "var"
+  },
+  {
+    "data": {
+      "id": "var-d0d90f9a-f7ed-45a3-817a-faaf5b360ee6",
+      "label": "0bs8",
+      "type": "var observed",
+      "parent": "plate-26376817-fb6a-40e8-983e-f89b4b902d64"
+    },
+    "classes": "var observed"
+  },
+  {
+    "data": {
+      "id": "param-d6b05f64-957c-4f14-878a-5a93f32071b9",
+      "label": "params",
+      "type": "param"
+    },
+    "classes": "param"
+  },
+  {
+    "data": {
+      "id": "var-d16205c6-309d-45be-a715-a559357d0085",
+      "label": "laten-7",
+      "type": "var",
+      "parent": "plate-26376817-fb6a-40e8-983e-f89b4b902d64"
+    },
+    "classes": "var"
+  },
+  {
+    "data": {
+      "id": "924e37ea-5ff9-44fb-8286-1a02caf4e155",
+      "source": "var-fe52e785-5977-4209-9c89-0db6e10de0cb",
+      "target": "var-d16205c6-309d-45be-a715-a559357d0085",
+      "type": "edge"
+    }
+  },
+  {
+    "data": {
+      "id": "13412da2-aab0-45ba-bc14-818006904115",
+      "source": "var-63924601-b233-406d-b270-5ac0f46ef7f3",
+      "target": "var-fe52e785-5977-4209-9c89-0db6e10de0cb",
+      "type": "edge"
+    }
+  },
+  {
+    "data": {
+      "id": "48dda714-a3c8-4b91-83a0-dcc87d2e9839",
+      "source": "var-433a45e5-8e6b-42d7-8121-9ac3cfe60420",
+      "target": "var-63924601-b233-406d-b270-5ac0f46ef7f3",
+      "type": "edge"
+    }
+  },
+  {
+    "data": {
+      "id": "a8740c41-2bcf-4859-a724-404e934a4f45",
+      "source": "var-d16205c6-309d-45be-a715-a559357d0085",
+      "target": "var-d0d90f9a-f7ed-45a3-817a-faaf5b360ee6",
+      "type": "edge"
+    }
+  },
+  {
+    "data": {
+      "id": "1391f863-9d6a-4628-b056-9d469ab7763d",
+      "source": "param-d6b05f64-957c-4f14-878a-5a93f32071b9",
+      "target": "var-fe52e785-5977-4209-9c89-0db6e10de0cb",
+      "type": "edge"
+    }
+  },
+  {
+    "data": {
+      "id": "97f03c37-7bde-4917-bd18-e81ae631b979",
+      "source": "param-574de54c-72b0-4df5-875c-ba874d20479c",
+      "target": "var-fe52e785-5977-4209-9c89-0db6e10de0cb",
+      "type": "edge"
+    }
+  }
+]

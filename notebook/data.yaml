@@ -1,0 +1,11 @@
+path: C:\Users\paulk\Documents\Computer Science Units\Dissertation 2\Env\main\notebook\data
+train: train/images
+val: validation/images
+nc: 6
+names:
+- arrow
+- arrow-head
+- latent
+- obs
+- param
+- plate

@@ -1,0 +1,11 @@
+[
+  {
+    "data": {
+      "id": "plate-a91fcba2-c88e-40df-ba1d-b77fa4793a16",
+      "label": "Plate1",
+      "type": "plate",
+      "sample": "10"
+    },
+    "classes": "plate"
+  }
+]

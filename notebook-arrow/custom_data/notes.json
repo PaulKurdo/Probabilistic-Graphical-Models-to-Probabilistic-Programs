@@ -1,0 +1,33 @@
+{
+  "categories": [
+    {
+      "id": 0,
+      "name": "arrow"
+    },
+    {
+      "id": 1,
+      "name": "arrow-head"
+    },
+    {
+      "id": 2,
+      "name": "latent"
+    },
+    {
+      "id": 3,
+      "name": "obs"
+    },
+    {
+      "id": 4,
+      "name": "param"
+    },
+    {
+      "id": 5,
+      "name": "plate"
+    }
+  ],
+  "info": {
+    "year": 2026,
+    "version": "1.0",
+    "contributor": "Label Studio"
+  }
+}

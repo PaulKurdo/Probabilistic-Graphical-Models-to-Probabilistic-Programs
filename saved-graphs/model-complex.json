@@ -1,0 +1,268 @@
+{
+  "elements": [
+    {
+      "data": {
+        "id": "var-92834896-aa44-4b75-9dc8-db0b6cc16158",
+        "label": "v_i",
+        "type": "var",
+        "parent": "plate-9e5607a0-1f57-4658-b9f1-b78aa5b42fb7",
+        "dist": {
+          "name": "Normal",
+          "params": {
+            "loc": {
+              "mode": "ref",
+              "ref": "var-50927864-dd2f-4cf5-97e7-942932cfd68b"
+            },
+            "scale": {
+              "mode": "ref",
+              "ref": "var-a98b05ac-aa2e-4e77-a8a0-ff6e948545a4"
+            }
+          }
+        }
+      },
+      "position": {
+        "x": 126.24999999999989,
+        "y": 506.25
+      }
+    },
+    {
+      "data": {
+        "id": "var-0f2b6fcf-deed-47b1-99fb-5c8ad5bead85",
+        "label": "obs",
+        "type": "var observed",
+        "parent": "plate-907e5e2b-2958-47d3-a9ee-704f87c1f0dc",
+        "dist": {
+          "name": "Normal",
+          "params": {
+            "loc": {
+              "mode": "value",
+              "value": "mean"
+            },
+            "scale": {
+              "mode": "ref",
+              "ref": "var-ef1938fa-87bf-4f1c-96ae-5078c43c4811"
+            }
+          }
+        }
+      },
+      "position": {
+        "x": 1893.75,
+        "y": 506.25
+      }
+    },
+    {
+      "data": {
+        "id": "var-c6e2cdd0-ff17-42d2-ac74-a1d375d8b315",
+        "label": "sigma_u",
+        "type": "var",
+        "dist": {
+          "name": "HalfNormal",
+          "params": {
+            "scale": {
+              "mode": "value",
+              "value": "3"
+            }
+          }
+        }
+      },
+      "position": {
+        "x": 1599.1666666666667,
+        "y": 243.75
+      }
+    },
+    {
+      "data": {
+        "id": "var-ef1938fa-87bf-4f1c-96ae-5078c43c4811",
+        "label": "sigma_obs",
+        "type": "var",
+        "dist": {
+          "name": "HalfNormal",
+          "params": {
+            "scale": {
+              "mode": "value",
+              "value": "100"
+            }
+          }
+        }
+      },
+      "position": {
+        "x": 2188.3333333333335,
+        "y": 243.75
+      }
+    },
+    {
+      "data": {
+        "id": "var-ef8e966e-26ce-4a79-be07-d9a55ec14c9b",
+        "label": "u_i",
+        "type": "var",
+        "parent": "plate-9e5607a0-1f57-4658-b9f1-b78aa5b42fb7",
+        "dist": {
+          "name": "Normal",
+          "params": {
+            "loc": {
+              "mode": "ref",
+              "ref": "var-56e200e2-fd93-41b3-8bdc-1676fb17ce2b"
+            },
+            "scale": {
+              "mode": "ref",
+              "ref": "var-c6e2cdd0-ff17-42d2-ac74-a1d375d8b315"
+            }
+          }
+        }
+      },
+      "position": {
+        "x": 1009.9999999999999,
+        "y": 506.25
+      }
+    },
+    {
+      "data": {
+        "id": "var-a98b05ac-aa2e-4e77-a8a0-ff6e948545a4",
+        "label": "sigma_v",
+        "type": "var",
+        "dist": {
+          "name": "HalfNormal",
+          "params": {
+            "scale": {
+              "mode": "value",
+              "value": "100"
+            }
+          }
+        }
+      },
+      "position": {
+        "x": 1009.9999999999999,
+        "y": 243.75
+      }
+    },
+    {
+      "data": {
+        "id": "var-56e200e2-fd93-41b3-8bdc-1676fb17ce2b",
+        "label": "mu_u",
+        "type": "var",
+        "dist": {
+          "name": "Normal",
+          "params": {
+            "loc": {
+              "mode": "value",
+              "value": "0"
+            },
+            "scale": {
+              "mode": "value",
+              "value": "3"
+            }
+          }
+        }
+      },
+      "position": {
+        "x": 420.83333333333314,
+        "y": 243.75
+      }
+    },
+    {
+      "data": {
+        "id": "var-50927864-dd2f-4cf5-97e7-942932cfd68b",
+        "label": "mu_v",
+        "type": "var",
+        "dist": {
+          "name": "Normal",
+          "params": {
+            "loc": {
+              "mode": "value",
+              "value": "0"
+            },
+            "scale": {
+              "mode": "value",
+              "value": "500"
+            }
+          }
+        }
+      },
+      "position": {
+        "x": -168.33333333333337,
+        "y": 243.75
+      }
+    },
+    {
+      "data": {
+        "id": "plate-9e5607a0-1f57-4658-b9f1-b78aa5b42fb7",
+        "label": "patient",
+        "type": "plate",
+        "sample": "176"
+      },
+      "position": {
+        "x": 568.125,
+        "y": 506.25
+      }
+    },
+    {
+      "data": {
+        "id": "plate-907e5e2b-2958-47d3-a9ee-704f87c1f0dc",
+        "label": "data",
+        "type": "plate",
+        "sample": "133"
+      },
+      "position": {
+        "x": 1893.75,
+        "y": 506.25
+      }
+    },
+    {
+      "data": {
+        "source": "var-ef8e966e-26ce-4a79-be07-d9a55ec14c9b",
+        "target": "var-0f2b6fcf-deed-47b1-99fb-5c8ad5bead85",
+        "type": "edge",
+        "id": "de8d8401-de1cba05-52e0-4a2a-a5e8-cb46d8c66195"
+      }
+    },
+    {
+      "data": {
+        "source": "var-92834896-aa44-4b75-9dc8-db0b6cc16158",
+        "target": "var-0f2b6fcf-deed-47b1-99fb-5c8ad5bead85",
+        "type": "edge",
+        "id": "c35d1ef2-c5831671-894f-4184-87db-f000507ab195"
+      }
+    },
+    {
+      "data": {
+        "source": "var-c6e2cdd0-ff17-42d2-ac74-a1d375d8b315",
+        "target": "var-ef8e966e-26ce-4a79-be07-d9a55ec14c9b",
+        "type": "edge",
+        "id": "2a07c155-fbec44c8-3abc-4a5e-8874-635bcf65f4b0"
+      }
+    },
+    {
+      "data": {
+        "source": "var-56e200e2-fd93-41b3-8bdc-1676fb17ce2b",
+        "target": "var-ef8e966e-26ce-4a79-be07-d9a55ec14c9b",
+        "type": "edge",
+        "id": "92a3da35-8f9d7a0e-1ae1-4922-9f7a-e4c8e1be354f"
+      }
+    },
+    {
+      "data": {
+        "source": "var-50927864-dd2f-4cf5-97e7-942932cfd68b",
+        "target": "var-92834896-aa44-4b75-9dc8-db0b6cc16158",
+        "type": "edge",
+        "id": "5d2823e7-0fe5be71-3158-4f26-aaa2-fefd5907219c"
+      }
+    },
+    {
+      "data": {
+        "source": "var-a98b05ac-aa2e-4e77-a8a0-ff6e948545a4",
+        "target": "var-92834896-aa44-4b75-9dc8-db0b6cc16158",
+        "type": "edge",
+        "id": "64ad14de-e08ab441-1df7-4e1c-90f9-44eb46aebce0"
+      }
+    },
+    {
+      "data": {
+        "source": "var-ef1938fa-87bf-4f1c-96ae-5078c43c4811",
+        "target": "var-0f2b6fcf-deed-47b1-99fb-5c8ad5bead85",
+        "type": "edge",
+        "id": "6638eb5d-cbdb75f5-8c90-4e1c-9c2e-2973c36b2b0e"
+      }
+    }
+  ],
+  "user_code": "mean = u_i[:133] + v_i[:133]"
+}

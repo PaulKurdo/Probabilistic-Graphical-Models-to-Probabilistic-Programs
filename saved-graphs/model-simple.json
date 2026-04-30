@@ -1,0 +1,138 @@
+{
+  "elements": [
+    {
+      "data": {
+        "id": "plate-d9ff9758-04b9-4006-9c28-0270aff7cf79",
+        "label": "Plate i",
+        "type": "plate",
+        "sample": "100"
+      },
+      "position": {
+        "x": 97,
+        "y": 285.5
+      }
+    },
+    {
+      "data": {
+        "id": "var-f17bc8a2-a192-4d90-b0ec-c8f6e2cc66f9",
+        "label": "X",
+        "parent": "plate-d9ff9758-04b9-4006-9c28-0270aff7cf79",
+        "type": "var",
+        "_edge_order": 1,
+        "dist": {
+          "name": "Beta",
+          "params": {
+            "concentration1": {
+              "mode": "ref",
+              "ref": "var-4fc44e2c-5fa3-4b23-82f0-ccf7805604a8"
+            },
+            "concentration0": {
+              "mode": "ref",
+              "ref": "var-6f418ea8-35b7-4cf0-9790-7d4c47229aaa"
+            }
+          }
+        }
+      },
+      "position": {
+        "x": 97,
+        "y": 213.5
+      }
+    },
+    {
+      "data": {
+        "id": "var-bebe568f-9070-4344-ba3e-33b8ecac6ee4",
+        "label": "Y",
+        "parent": "plate-d9ff9758-04b9-4006-9c28-0270aff7cf79",
+        "type": "var observed",
+        "dist": {
+          "name": "Exponential",
+          "params": {
+            "rate": {
+              "mode": "value",
+              "value": "rate"
+            }
+          }
+        }
+      },
+      "position": {
+        "x": 97,
+        "y": 357
+      }
+    },
+    {
+      "data": {
+        "id": "var-4fc44e2c-5fa3-4b23-82f0-ccf7805604a8",
+        "label": "X_a",
+        "type": "var",
+        "_edge_order": 1,
+        "dist": {
+          "name": "Normal",
+          "params": {
+            "loc": {
+              "mode": "value",
+              "value": "0"
+            },
+            "scale": {
+              "mode": "value",
+              "value": "1"
+            }
+          }
+        }
+      },
+      "position": {
+        "x": 41,
+        "y": 26
+      }
+    },
+    {
+      "data": {
+        "source": "var-4fc44e2c-5fa3-4b23-82f0-ccf7805604a8",
+        "target": "var-f17bc8a2-a192-4d90-b0ec-c8f6e2cc66f9",
+        "type": "edge",
+        "id": "1bc6f154-69ea78a8-8b0c-4fa3-a279-1b3516ec8ca3"
+      }
+    },
+    {
+      "data": {
+        "source": "var-f17bc8a2-a192-4d90-b0ec-c8f6e2cc66f9",
+        "target": "var-bebe568f-9070-4344-ba3e-33b8ecac6ee4",
+        "type": "edge",
+        "id": "597dc191-ac31faf6-8d9a-4517-bd66-d8c61c2326ff"
+      }
+    },
+    {
+      "data": {
+        "id": "var-6f418ea8-35b7-4cf0-9790-7d4c47229aaa",
+        "label": "X_b",
+        "type": "var",
+        "dist": {
+          "name": "Normal",
+          "params": {
+            "loc": {
+              "mode": "value",
+              "value": "2"
+            },
+            "scale": {
+              "mode": "value",
+              "value": "2"
+            }
+          }
+        },
+        "_edge_order": 1
+      },
+      "position": {
+        "x": 153,
+        "y": 26
+      }
+    },
+    {
+      "data": {
+        "source": "var-6f418ea8-35b7-4cf0-9790-7d4c47229aaa",
+        "target": "var-f17bc8a2-a192-4d90-b0ec-c8f6e2cc66f9",
+        "type": "edge",
+        "id": "b5cba9a0-c7d3-4025-b039-5b8f4fa6d908"
+      }
+    }
+  ],
+  "user_code": "rate = jnp.maximum(X, 1e-6)"
+}

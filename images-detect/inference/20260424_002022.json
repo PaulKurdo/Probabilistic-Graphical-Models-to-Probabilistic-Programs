@@ -1,0 +1,178 @@
+[
+  {
+    "data": {
+      "id": "plate-15963cbd-cb53-4193-bbe5-57b278284f20",
+      "label": "Plate1",
+      "type": "plate",
+      "sample": "10"
+    },
+    "classes": "plate"
+  },
+  {
+    "data": {
+      "id": "plate-af86f3c6-d911-45f2-9396-c817fb666292",
+      "label": "Plate2",
+      "type": "plate",
+      "sample": "10"
+    },
+    "classes": "plate"
+  },
+  {
+    "data": {
+      "id": "plate-4977fe27-f406-4b2b-a36a-69183009740a",
+      "label": "Plate3",
+      "type": "plate",
+      "sample": "10"
+    },
+    "classes": "plate"
+  },
+  {
+    "data": {
+      "id": "plate-6f7dc5e1-c203-4acd-8446-163004e729c6",
+      "label": "Plate4",
+      "type": "plate",
+      "sample": "10"
+    },
+    "classes": "plate"
+  },
+  {
+    "data": {
+      "id": "plate-57802cab-0d2c-4945-996f-dbfccf865240",
+      "label": "Plate5",
+      "type": "plate",
+      "sample": "10"
+    },
+    "classes": "plate"
+  },
+  {
+    "data": {
+      "id": "var-1d4f7a4c-96a0-4278-9bb2-8a327d3be541",
+      "label": "latent",
+      "type": "var"
+    },
+    "classes": "var"
+  },
+  {
+    "data": {
+      "id": "var-e88ebdcf-9d62-4506-9606-d701723cdc45",
+      "label": "latent1",
+      "type": "var",
+      "parent": "plate-4977fe27-f406-4b2b-a36a-69183009740a"
+    },
+    "classes": "var"
+  },
+  {
+    "data": {
+      "id": "var-55e06616-5158-43e3-a2c9-07715efa7a37",
+      "label": "latent2",
+      "type": "var"
+    },
+    "classes": "var"
+  },
+  {
+    "data": {
+      "id": "var-95685e30-aaf3-4792-b826-493fb3064a25",
+      "label": "latent3",
+      "type": "var"
+    },
+    "classes": "var"
+  },
+  {
+    "data": {
+      "id": "var-e2704856-4c96-4502-ae65-3f876bfe5f6f",
+      "label": "latent4",
+      "type": "var"
+    },
+    "classes": "var"
+  },
+  {
+    "data": {
+      "id": "var-e7e968d3-4560-4bec-bbfe-d0e13b6a80ce",
+      "label": "z",
+      "type": "var observed",
+      "parent": "plate-15963cbd-cb53-4193-bbe5-57b278284f20"
+    },
+    "classes": "var observed"
+  },
+  {
+    "data": {
+      "id": "var-948e5f55-252c-4b0e-992b-65a213b587b1",
+      "label": "latent9",
+      "type": "var",
+      "parent": "plate-6f7dc5e1-c203-4acd-8446-163004e729c6"
+    },
+    "classes": "var"
+  },
+  {
+    "data": {
+      "id": "var-41453bba-5231-4d83-816a-e047c3c51f05",
+      "label": "obs",
+      "type": "var observed"
+    },
+    "classes": "var observed"
+  },
+  {
+    "data": {
+      "id": "var-cd867cfc-74e5-41a8-a8b7-8fe59ee004ce",
+      "label": "latent18",
+      "type": "var"
+    },
+    "classes": "var"
+  },
+  {
+    "data": {
+      "id": "8e689dd1-9b79-4780-a970-3a71babf9b66",
+      "source": "var-1d4f7a4c-96a0-4278-9bb2-8a327d3be541",
+      "target": "var-948e5f55-252c-4b0e-992b-65a213b587b1",
+      "type": "edge"
+    }
+  },
+  {
+    "data": {
+      "id": "4f6405f0-f35b-49d2-b0e6-4cac9d3f2989",
+      "source": "var-55e06616-5158-43e3-a2c9-07715efa7a37",
+      "target": "var-e88ebdcf-9d62-4506-9606-d701723cdc45",
+      "type": "edge"
+    }
+  },
+  {
+    "data": {
+      "id": "18ffd587-85fc-4886-b7ed-57af64bc0c28",
+      "source": "var-e7e968d3-4560-4bec-bbfe-d0e13b6a80ce",
+      "target": "var-948e5f55-252c-4b0e-992b-65a213b587b1",
+      "type": "edge"
+    }
+  },
+  {
+    "data": {
+      "id": "41a4a099-de13-4dc3-adc2-d90f89424e8f",
+      "source": "var-cd867cfc-74e5-41a8-a8b7-8fe59ee004ce",
+      "target": "var-948e5f55-252c-4b0e-992b-65a213b587b1",
+      "type": "edge"
+    }
+  },
+  {
+    "data": {
+      "id": "ba48a6d4-6aa6-40d7-9da2-11fc1c1a63e6",
+      "source": "var-e88ebdcf-9d62-4506-9606-d701723cdc45",
+      "target": "var-e7e968d3-4560-4bec-bbfe-d0e13b6a80ce",
+      "type": "edge"
+    }
+  },
+  {
+    "data": {
+      "id": "ce702eeb-3cd2-4b51-a99c-3e06110ca239",
+      "source": "var-95685e30-aaf3-4792-b826-493fb3064a25",
+      "target": "var-e88ebdcf-9d62-4506-9606-d701723cdc45",
+      "type": "edge"
+    }
+  },
+  {
+    "data": {
+      "id": "27214073-9e67-4e5a-8379-0e553fb412b7",
+      "source": "var-e2704856-4c96-4502-ae65-3f876bfe5f6f",
+      "target": "var-e7e968d3-4560-4bec-bbfe-d0e13b6a80ce",
+      "type": "edge"
+    }
+  }
+]

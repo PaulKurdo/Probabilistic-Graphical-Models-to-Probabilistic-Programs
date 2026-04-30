@@ -1,0 +1,11 @@
+path: C:\Users\Daniel\Documents\BathUni\Dissertation 2\Env\main\notebook-nodes\data
+train: train/images
+val: validation/images
+nc: 6
+names:
+- arrow
+- arrow-head
+- latent
+- obs
+- param
+- plate
